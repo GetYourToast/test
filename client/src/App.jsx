@@ -19,7 +19,7 @@ export default function App() {
 
     intervalRef.current = setInterval(async () => {
       try {
-        const res = await fetch("http://localhost:7050/generate", {
+        const res = await fetch(`${import.meta.env.VITE_API_URL}/generate`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
